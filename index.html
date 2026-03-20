@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Disaster Predictor</title>
+</head>
+<body>
+
+<h1>Disaster Tweet Checker</h1>
+
+<form action="/predict" method="post">
+    <input type="text" name="tweet" placeholder="Enter tweet here" required>
+    <button type="submit">Predict</button>
+</form>
+
+{% if prediction_text %}
+<h2>{{ prediction_text }}</h2>
+{% endif %}
+
+</body>
+</html>
